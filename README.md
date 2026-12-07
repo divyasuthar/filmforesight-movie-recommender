@@ -1,13 +1,18 @@
-# filmforesight-movie-recommender
-Content based Netflix movie and TV show recommender using TF-IDF and cosine similarity, with data cleaning and visual analysis.
+# FilmForesight: Netflix Movie and TV Show Recommender
 
-## What it does
-- Cleans a dataset of 8,800+ Netflix titles (fills missing values, standardizes text).
-- Explores the data with bar charts, pie charts, word clouds and a map (genres, countries, release years, ratings, durations).
-- Combines each title's type, director, cast, genres, rating and description into text, converts it to TF-IDF features, and compares titles with cosine similarity.
-- Lets you type a title and get similar movies and TV shows, using an interactive widget.
+You type in a movie or TV show, and this notebook suggests similar ones from the Netflix catalog.
 
-Example: searching for "Chappie" returns District 9, Real Steel, Hardcore Henry and A Monster Calls.
+## What I did
+- Cleaned a dataset of 8,800+ Netflix titles. I filled in missing values and made the text consistent.
+- Looked at the data with bar charts, pie charts, word clouds and a map (genres, countries, release years, ratings, durations).
+- Put each title's type, director, cast, genres, rating and description together into one piece of text.
+- Turned that text into numbers with TF-IDF, then used cosine similarity to find the titles that are closest to the one you pick.
+- Added a small widget so you can type a title and see the suggestions.
+
+Example: searching for "Chappie" gives District 9, Real Steel, Hardcore Henry and A Monster Calls.
+
+## How I checked it
+I tried it on a set of sample titles and looked at whether the suggestions made sense. I did not measure it with a score, so I can't say how accurate it is in numbers.
 
 ## Tools
 Python, Pandas, NumPy, Scikit-learn (TF-IDF, cosine similarity), Plotly, Matplotlib, WordCloud, ipywidgets
